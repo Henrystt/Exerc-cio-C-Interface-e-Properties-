@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Exercicito de pratica/1.0.0": {
+        "runtime": {
+          "Exercicito de pratica.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Exercicito de pratica/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

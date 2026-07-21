@@ -1,0 +1,14 @@
+C:\Users\Andrey Barros\source\repos\Exercicito de pratica\bin\Debug\net10.0\Exercicito de pratica.exe
+C:\Users\Andrey Barros\source\repos\Exercicito de pratica\bin\Debug\net10.0\Exercicito de pratica.deps.json
+C:\Users\Andrey Barros\source\repos\Exercicito de pratica\bin\Debug\net10.0\Exercicito de pratica.runtimeconfig.json
+C:\Users\Andrey Barros\source\repos\Exercicito de pratica\bin\Debug\net10.0\Exercicito de pratica.dll
+C:\Users\Andrey Barros\source\repos\Exercicito de pratica\bin\Debug\net10.0\Exercicito de pratica.pdb
+C:\Users\Andrey Barros\source\repos\Exercicito de pratica\obj\Debug\net10.0\Exercicito de pratica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Andrey Barros\source\repos\Exercicito de pratica\obj\Debug\net10.0\Exercicito de pratica.AssemblyInfoInputs.cache
+C:\Users\Andrey Barros\source\repos\Exercicito de pratica\obj\Debug\net10.0\Exercicito de pratica.AssemblyInfo.cs
+C:\Users\Andrey Barros\source\repos\Exercicito de pratica\obj\Debug\net10.0\Exercicito de pratica.csproj.CoreCompileInputs.cache
+C:\Users\Andrey Barros\source\repos\Exercicito de pratica\obj\Debug\net10.0\Exercicito de pratica.dll
+C:\Users\Andrey Barros\source\repos\Exercicito de pratica\obj\Debug\net10.0\refint\Exercicito de pratica.dll
+C:\Users\Andrey Barros\source\repos\Exercicito de pratica\obj\Debug\net10.0\Exercicito de pratica.pdb
+C:\Users\Andrey Barros\source\repos\Exercicito de pratica\obj\Debug\net10.0\Exercicito de pratica.genruntimeconfig.cache
+C:\Users\Andrey Barros\source\repos\Exercicito de pratica\obj\Debug\net10.0\ref\Exercicito de pratica.dll
