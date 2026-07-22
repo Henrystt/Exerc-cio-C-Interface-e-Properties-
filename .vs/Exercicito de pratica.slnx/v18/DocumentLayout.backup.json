@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\Andrey Barros\\source\\repos\\Exercicito de pratica\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{61B0AABB-7C74-4D0A-AAF1-76664E45A8F3}|Exercicito de pratica.csproj|c:\\users\\andrey barros\\source\\repos\\exercicito de pratica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{61B0AABB-7C74-4D0A-AAF1-76664E45A8F3}|Exercicito de pratica.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7AC1D34B-CE50-7387-C5C7-38CB896B0545}|Exercicito de pratica.csproj|c:\\users\\andrey barros\\source\\repos\\exercicito de pratica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AC1D34B-CE50-7387-C5C7-38CB896B0545}|Exercicito de pratica.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,9 +22,9 @@
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Andrey Barros\\source\\repos\\Exercicito de pratica\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\Andrey Barros\\source\\repos\\Exercicito de pratica\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAgwBsAAAAaAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Andrey Barros\\source\\repos\\Exercicito de pratica\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwC8AAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-21T19:56:09.721Z",
               "EditorCaption": ""

@@ -12,3 +12,4 @@ C:\Users\Andrey Barros\source\repos\Exercicito de pratica\obj\Debug\net10.0\refi
 C:\Users\Andrey Barros\source\repos\Exercicito de pratica\obj\Debug\net10.0\Exercicito de pratica.pdb
 C:\Users\Andrey Barros\source\repos\Exercicito de pratica\obj\Debug\net10.0\Exercicito de pratica.genruntimeconfig.cache
 C:\Users\Andrey Barros\source\repos\Exercicito de pratica\obj\Debug\net10.0\ref\Exercicito de pratica.dll
+C:\Users\Andrey Barros\source\repos\Exercicito de pratica\obj\Debug\net10.0\Exercicito de pratica.sourcelink.json

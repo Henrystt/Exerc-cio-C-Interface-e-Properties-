@@ -4,11 +4,24 @@
     {
         static void Main(string[] args)
         {
-            Usuario u1 = new Usuario();
-              u1.Idade = 18;
-              u1.Nome = "Sales";
 
-            List <INotificador> Plataformas  = new List<INotificador>
+            try
+            {
+                Usuario u1 = new Usuario();
+                Console.Write("Digite seu Nome: ");
+                u1.Nome = Console.ReadLine();
+                Console.Write("Digite sua Idade: ");
+                u1.Idade = int.Parse(Console.ReadLine());
+            }
+            catch (ArgumentException ex)
+            {
+                Console.WriteLine($"Erro capturado: {ex.Message}");
+
+            }
+
+
+
+            List<INotificador> Plataformas = new List<INotificador>
             {
                 new NotificadorEmail(),
                 new NotificadorSMS()
@@ -16,14 +29,30 @@
 
             foreach (var U in Plataformas)
             {
-                U.Enviar($"Bem vindo, {u1.Nome}!");   
+                U.Enviar($"Bem vindo, {u1.Nome}!");
             }
-        }
+            }
     }
 
     class Usuario
     {
-        public string Nome { get; set; }
+        private string nome;
+        public string Nome 
+        {
+            get 
+            { 
+                return nome;
+            }
+
+            set 
+            {
+                if (value == "")
+                    throw new ArgumentException("Nome Vazio");
+
+                nome = value;
+            } 
+        
+        }
 
         private int idade;
         public int Idade 
@@ -35,7 +64,7 @@
 
             set
             {
-                if (value < 0)
+                if (value < 0 || value == 0)
                     throw new ArgumentException("Idade não pode ser negativa");
                 idade = value;
             }
