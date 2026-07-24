@@ -1,94 +1,100 @@
-﻿namespace Exercicito_de_pratica
+﻿namespace Exercicito_de_pratica;
+
+internal class Program
 {
-    internal class Program
+    static void Main(string[] args)
     {
-        static void Main(string[] args)
-        {
+        var notificadores = CriarNotificadores();
 
-            try
-            {
-                Usuario u1 = new Usuario();
-                Console.Write("Digite seu Nome: ");
-                u1.Nome = Console.ReadLine();
-                Console.Write("Digite sua Idade: ");
-                u1.Idade = int.Parse(Console.ReadLine());
-            }
-            catch (ArgumentException ex)
-            {
-                Console.WriteLine($"Erro capturado: {ex.Message}");
+        if (!TentarCadastrarUsuario(out Usuario usuario))
+            return;
 
-            }
-
-
-
-            List<INotificador> Plataformas = new List<INotificador>
-            {
-                new NotificadorEmail(),
-                new NotificadorSMS()
-            };
-
-            foreach (var U in Plataformas)
-            {
-                U.Enviar($"Bem vindo, {u1.Nome}!");
-            }
-            }
+        EnviarBoasVindas(notificadores, usuario);
     }
 
-    class Usuario
+    static List<INotificador> CriarNotificadores() =>
+    [
+        new NotificadorEmail(),
+        new NotificadorSMS()
+    ];
+
+    static bool TentarCadastrarUsuario(out Usuario usuario)
     {
-        private string nome;
-        public string Nome 
+        usuario = new Usuario();
+
+        try
         {
-            get 
-            { 
-                return nome;
-            }
+            Console.Write("Digite seu nome: ");
+            usuario.Nome = Console.ReadLine() ?? string.Empty;
 
-            set 
-            {
-                if (value == "")
-                    throw new ArgumentException("Nome Vazio");
+            Console.Write("Digite sua idade: ");
+            string idadeTexto = Console.ReadLine() ?? string.Empty;
 
-                nome = value;
-            } 
-        
+            if (!int.TryParse(idadeTexto, out int idade))
+                throw new ArgumentException("Idade inválida. Digite um número inteiro.");
+
+            usuario.Idade = idade;
+            return true;
         }
-
-        private int idade;
-        public int Idade 
+        catch (ArgumentException ex)
         {
-            get
-            {
-                return idade;
-            }
-
-            set
-            {
-                if (value < 0 || value == 0)
-                    throw new ArgumentException("Idade não pode ser negativa");
-                idade = value;
-            }
-        }
-
-    }
-
-    interface INotificador {
-        void Enviar(string mensagem);
-    }
-
-    class NotificadorEmail : INotificador {
-        public void Enviar(string mensagem)
-        {
-            Console.WriteLine($"[EMAIL] Enviando: {mensagem}");
+            Console.WriteLine($"Erro: {ex.Message}");
+            return false;
         }
     }
 
-    class NotificadorSMS : INotificador
+    static void EnviarBoasVindas(IEnumerable<INotificador> notificadores, Usuario usuario)
     {
-        public void Enviar(string mensagem)
-        {
-            Console.WriteLine($"[SMS] Enviando: {mensagem}");
-        }
+        string mensagem = $"Bem-vindo, {usuario.Nome}!";
 
+        foreach (var notificador in notificadores)
+            notificador.Enviar(mensagem);
     }
+}
+
+class Usuario
+{
+    private string nome = string.Empty;
+    private int idade;
+
+    public string Nome
+    {
+        get => nome;
+        set
+        {
+            if (string.IsNullOrWhiteSpace(value))
+                throw new ArgumentException("Nome não pode ser vazio.");
+
+            nome = value.Trim();
+        }
+    }
+
+    public int Idade
+    {
+        get => idade;
+        set
+        {
+            if (value <= 0)
+                throw new ArgumentException("Idade deve ser maior que zero.");
+
+            idade = value;
+        }
+    }
+}
+
+interface INotificador
+{
+    void Enviar(string mensagem);
+}
+
+class NotificadorEmail : INotificador
+{
+    public void Enviar(string mensagem) =>
+        Console.WriteLine($"[EMAIL] Enviando: {mensagem}");
+}
+
+class NotificadorSMS : INotificador
+{
+    public void Enviar(string mensagem) =>
+        Console.WriteLine($"[SMS] Enviando: {mensagem}");
 }
